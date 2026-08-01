@@ -72,6 +72,8 @@ class MainActivity : AppCompatActivity() {
         if (selectDates.size >= 2) {
             selectedDates.add(selectDates.get(0))
             selectedDates.add(selectDates.get(selectDates.size - 1))
+        } else {
+            selectedDates.add(Date())//默认选中今天
         }
         calendarView.init(calendarCurrent.time, calendarMax.time, Common.FORMATTER_yyyy_mm) //
             .inMode(CalendarPickerView.SelectionMode.RANGE) //
